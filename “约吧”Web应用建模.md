@@ -7,3 +7,5 @@
 # 导航建模
 # 过程建模
 # 展示建模
+### 以下为展示建模中的时序图
+![](http://a2.qpic.cn/psb?/55324bd3-bc7e-4fff-9896-ecfef75c1352/7WxauT0zwGpjKDOQ2y1rKDyZfWdn6Y5qvO5dxRDnKqo!/b/dCUAAAAAAAAA&bo=RAMiAkQDIgIDACU!&rf=viewer_4)
