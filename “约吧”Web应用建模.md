@@ -7,6 +7,8 @@
 ### 公告创建状态图
 ![公告创建状态图](http://a3.qpic.cn/psb?/ab9668f1-6e89-4d57-802e-410e6806531f/Dyc48uHEvOIpbk4B5vAuk4hYa.kSYBZykpUXna5ARAI!/b/dF8n624nHwAA&ek=1&kp=1&pt=0&bo=vQOIAQAAAAAFBxM!&sce=0-12-12&rf=viewer_4)
 # 导航建模
+### 超文本结构模型
+![](http://a2.qpic.cn/psb?/db8df3ff-a9ba-418d-a4cc-b86c45b37efd/Kvs9z.ZwvijFN9uWXBKrpK10Ir68r.UQSm5.JuJMaVY!/b/dAlyT262EAAA&ek=1&kp=1&pt=0&bo=EgJmAQAAAAADB1U!&sce=0-12-12&rf=viewer_4)
 # 过程建模
 # 展示建模
 ### 以下为展示建模中的时序图
