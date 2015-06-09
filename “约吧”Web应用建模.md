@@ -1,6 +1,8 @@
 # 项目简介
 ### “约吧”项目为大家提供一个任务和活动发布的平台，支持发布功能，加入他人发布的活动的功能。可以有效的实现聚会、活动的组织功能。
 # 功能需求建模
+### 用例图
+![](http://a2.qpic.cn/psb?/ab9668f1-6e89-4d57-802e-410e6806531f/0BNoRP*WhV.sF0a6MNEV7q47gHxDDlnNqmOxyvlKxZw!/b/dBYtfG8ZIAAA&bo=0wLoAQAAAAAFBxw!&rf=viewer_4)
 # 内容建模
 ### 类图
 ![](http://a3.qpic.cn/psb?/ab9668f1-6e89-4d57-802e-410e6806531f/2JAwFs0bZTebgDmyAamWVmLsRTmXTRBah7pagMTKmPw!/b/dNUCTm6wEAAA&bo=9wMtAgAAAAADB*k!&rf=viewer_4)
