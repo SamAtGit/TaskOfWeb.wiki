@@ -2,7 +2,8 @@
 ### “约吧”项目为大家提供一个任务和活动发布的平台，支持发布功能，加入他人发布的活动的功能。可以有效的实现聚会、活动的组织功能。
 # 功能需求建模
 # 内容建模
-![公告创建状态图](http://user.qzone.qq.com/1250530035/4)
+### 公告创建状态图
+![公告创建状态图](http://a3.qpic.cn/psb?/ab9668f1-6e89-4d57-802e-410e6806531f/Dyc48uHEvOIpbk4B5vAuk4hYa.kSYBZykpUXna5ARAI!/b/dF8n624nHwAA&ek=1&kp=1&pt=0&bo=vQOIAQAAAAAFBxM!&sce=0-12-12&rf=viewer_4)
 # 导航建模
 # 过程建模
 # 展示建模
